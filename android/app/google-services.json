@@ -1,0 +1,115 @@
+{
+  "project_info": {
+    "project_number": "673730222687",
+    "firebase_url": "https://motocabz-ddac8-default-rtdb.firebaseio.com",
+    "project_id": "motocabz-ddac8",
+    "storage_bucket": "motocabz-ddac8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:673730222687:android:787ff3bd92b34ec1e5d9ea",
+        "android_client_info": {
+          "package_name": "com.motocabz.customer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "673730222687-1l49lghr9a9goqroau9h1530ksncv06r.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.motocabz.customer",
+            "certificate_hash": "3c600719e3643d37b6d1f380c514a609b41a2021"
+          }
+        },
+        {
+          "client_id": "673730222687-50v6429os0obdkqnedlag2cb1kcfebni.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.motocabz.customer",
+            "certificate_hash": "db1d58792f0356a9439a843ebee89c074b1458b0"
+          }
+        },
+        {
+          "client_id": "673730222687-uf508ktqok0hkoia2vhldslqsg220esj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAE_wxOD-Mq72WLzMnxhAJT69rY720O-I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "673730222687-uf508ktqok0hkoia2vhldslqsg220esj.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "673730222687-8iici7d8k1b4ir5u95fj28psq9rab4ju.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.moto.customer"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:673730222687:android:3e2cee59732efe43e5d9ea",
+        "android_client_info": {
+          "package_name": "com.motocabz.driver"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "673730222687-s19c93vkna79pkhcf8mhoean8mvhjn5s.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.motocabz.driver",
+            "certificate_hash": "db1d58792f0356a9439a843ebee89c074b1458b0"
+          }
+        },
+        {
+          "client_id": "673730222687-v0fvssgsnc6c4l08ghkdug2kf5ikvp57.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.motocabz.driver",
+            "certificate_hash": "3c600719e3643d37b6d1f380c514a609b41a2021"
+          }
+        },
+        {
+          "client_id": "673730222687-uf508ktqok0hkoia2vhldslqsg220esj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAE_wxOD-Mq72WLzMnxhAJT69rY720O-I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "673730222687-uf508ktqok0hkoia2vhldslqsg220esj.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "673730222687-8iici7d8k1b4ir5u95fj28psq9rab4ju.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.moto.customer"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
